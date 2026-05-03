@@ -3,7 +3,7 @@
 <h1>Modar Ibrahim</h1>
 
 <p>
-  <b>AI Engineer · Researcher</b> &nbsp;·&nbsp; LLM systems, agentic tooling, ML for the physical world
+  <b>AI Engineer · Researcher</b> &nbsp;·&nbsp; Agents, LLM harness infrastructure, applied ML
 </p>
 
 <p>
@@ -16,22 +16,16 @@
 
 ---
 
-> ### Coming soon — an open-source AI harness
->
-> A new framework for building, evaluating, and shipping LLM-powered systems is in active development.
-> &nbsp;**Star this profile or watch the pinned repo to get the release.**
-
----
-
 ## About
 
-I build **LLM systems** and **applied ML** that hold up outside notebooks — retrieval pipelines, agentic tooling for scientific workflows, and machine learning for Earth observation. Currently writing several research papers and shipping an open-source AI harness for the broader ML community.
+I build **LLM systems** and **applied ML** that hold up outside notebooks. My day-to-day work centers on **agents, agentic tooling, and harness-style infrastructure** for LLM-powered systems — orchestration, evaluation, tracing, and the unglamorous plumbing that turns a clever prompt into a reliable product. Alongside that, I work on retrieval pipelines and machine learning for Earth observation, and I'm currently writing several research papers.
 
 Engineering values I keep coming back to: **traceability**, **reproducibility**, and **clean separation between research code and production code**.
 
-## Currently building
+## Current scope
 
-- **Open-source AI harness** — release imminent
+- **Agents & agentic systems** — multi-step planning, tool use, self-correction loops, and evaluation harnesses
+- **LLM harness infrastructure** — orchestration, tracing, structured prompts, eval pipelines, config systems
 - **Agentic research tooling** — Claude Code plugins for systematic literature review with full citation traceability
 - **RAG in low-resource languages** — Arabic-first retrieval pipelines with intent classification and grounded generation
 - **ML for remote sensing** — multispectral feature engineering and gradient-boosted models on Sentinel-2 imagery
@@ -40,43 +34,31 @@ Engineering values I keep coming back to: **traceability**, **reproducibility**,
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### [Research Companion for Claude Code](https://github.com/modaribrahim/research-companion)
+### [Research Companion](https://github.com/modaribrahim/research-companion)
 
-A Claude Code plugin for systematic academic paper discovery and analysis.
-Searches **arXiv, Semantic Scholar, OpenAlex**; performs PageRank-based citation network analysis; generates literature-review reports with **every claim cited**.
+A Claude Code plugin for systematic academic paper discovery and analysis. Searches **arXiv, Semantic Scholar, OpenAlex**; PageRank-based citation network analysis; literature-review reports with **every claim cited**.
 
-`Python` · `Claude Code Plugin` · `Research Tooling`
-
-</td>
-<td width="50%" valign="top">
-
-### [Syrian Heritage Conversational RAG](https://github.com/modaribrahim/AI-Syrian-Conversational-RAG)
-
-A production-shaped RAG agent. Modular architecture with **FastAPI** + **Streamlit**, intent classification, retriever, response grader, web-search fallback (Tavily), summarizer. LLM inference via Groq.
-
-`Python` · `LangGraph` · `FastAPI` · `RAG`
+`Python` · `Claude Code` · `Agents`
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### [AOD Estimation — Solafune Challenge](https://github.com/modaribrahim/aerosol_depth_estimation_using_machine_learning)
+### [Syrian Heritage RAG](https://github.com/modaribrahim/AI-Syrian-Conversational-RAG)
 
-End-to-end ML pipeline estimating Aerosol Optical Depth from 13-band Sentinel-2 imagery. Statistical, spectral-index, and GLCM texture features feeding a CatBoost regressor — **Pearson 0.98** on the private leaderboard.
+A production-shaped RAG agent. Modular **FastAPI** + **Streamlit** architecture with intent classification, retriever, response grader, web-search fallback (Tavily), summarizer. LLM inference via Groq.
+
+`LangGraph` · `FastAPI` · `RAG`
+
+</td>
+<td width="33%" valign="top">
+
+### [AOD Estimation](https://github.com/modaribrahim/aerosol_depth_estimation_using_machine_learning)
+
+End-to-end ML pipeline estimating Aerosol Optical Depth from 13-band Sentinel-2 imagery. Statistical, spectral-index, and GLCM texture features feeding a CatBoost regressor — **Pearson 0.98** on private leaderboard (Solafune).
 
 `CatBoost` · `Sentinel-2` · `Remote Sensing`
-
-</td>
-<td width="50%" valign="top">
-
-### Open-source AI harness &nbsp;<sub>**[ coming soon ]**</sub>
-
-A new framework for building and evaluating LLM-powered systems. Designed around clean abstractions for prompts, evals, tracing, and configuration.
-
-`Python` · `PyTorch` · `Hydra` · `W&B`
 
 </td>
 </tr>
