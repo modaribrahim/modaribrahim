@@ -42,7 +42,7 @@ Engineering values I keep coming back to: **traceability**, **reproducibility**,
 <tr>
 <td width="50%" valign="top">
 
-### [Research Companion for Claude Code](https://github.com/modaribrahim/A-Claude-Code-plugin-for-systematic-academic-paper-discovery-and-analysis)
+### [Research Companion for Claude Code](https://github.com/modaribrahim/research-companion)
 
 A Claude Code plugin for systematic academic paper discovery and analysis.
 Searches **arXiv, Semantic Scholar, OpenAlex**; performs PageRank-based citation network analysis; generates literature-review reports with **every claim cited**.
@@ -52,7 +52,7 @@ Searches **arXiv, Semantic Scholar, OpenAlex**; performs PageRank-based citation
 </td>
 <td width="50%" valign="top">
 
-### [Syrian Heritage Conversational RAG](https://github.com/modaribrahim/AI-Syrian-Conersational-RAG)
+### [Syrian Heritage Conversational RAG](https://github.com/modaribrahim/AI-Syrian-Conversational-RAG)
 
 A production-shaped RAG agent. Modular architecture with **FastAPI** + **Streamlit**, intent classification, retriever, response grader, web-search fallback (Tavily), summarizer. LLM inference via Groq.
 
