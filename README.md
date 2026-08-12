@@ -29,6 +29,7 @@ Engineering values I keep coming back to: **traceability**, **reproducibility**,
 - **Agentic research tooling** — Claude Code plugins for systematic literature review with full citation traceability
 - **RAG in low-resource languages** — Arabic-first retrieval pipelines with intent classification and grounded generation
 - **ML for remote sensing** — multispectral feature engineering and gradient-boosted models on Sentinel-2 imagery
+- **LLM data pipelines** — YouTube comment intelligence: LLM-labeled structured analysis, vector search, async job workers
 
 ## Featured work
 
@@ -61,6 +62,19 @@ End-to-end ML pipeline estimating Aerosol Optical Depth from 13-band Sentinel-2 
 `CatBoost` · `Sentinel-2` · `Remote Sensing`
 
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+### [CreatorOS — YouTube Comment Intelligence](https://github.com/modaribrahim/creatoros-backend)
+
+Production backend that turns YouTube comments into structured audience intelligence. **FastAPI** + **Celery** pipeline fetches comments, labels them with an LLM-controlled vocabulary, embeds them (pgvector), and powers hybrid semantic search plus a tool-calling AI chat assistant.
+
+`FastAPI` · `Celery` · `pgvector` · `RAG`
+
+</td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 
@@ -104,6 +118,10 @@ End-to-end ML pipeline estimating Aerosol Optical Depth from 13-band Sentinel-2 
 <td><b>Backend / Infra</b></td>
 <td>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square" />
+<img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
 <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
 <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
