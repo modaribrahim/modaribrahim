@@ -28,7 +28,7 @@ Engineering values I keep coming back to: **traceability**, **reproducibility**,
 - **LLM harness infrastructure** — orchestration, tracing, structured prompts, eval pipelines, config systems
 - **Agentic research tooling** — Claude Code plugins for systematic literature review with full citation traceability
 - **RAG in low-resource languages** — Arabic-first retrieval pipelines with intent classification and grounded generation
-- **ML for remote sensing** — multispectral feature engineering and gradient-boosted models on Sentinel-2 imagery
+- **ML for remote sensing** — multispectral feature engineering and gradient-boosted models on Sentinel-2 imagery, and deep-learning nowcasting of precipitation from satellite IR (PyTorch U-Net)
 - **LLM data pipelines** — YouTube comment intelligence: LLM-labeled structured analysis, vector search, async job workers
 
 ## Featured work
@@ -74,6 +74,15 @@ Production backend that turns YouTube comments into structured audience intellig
 
 </td>
 <td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+
+### [Precipitation Nowcasting](https://github.com/modaribrahim/precipitation-nowcasting)
+
+Deep-learning nowcasting of rainfall from geostationary satellite IR imagery. A full-resolution 81×81 U-Net predicts 41×41 GPM rainfall fields from three successive frames — **public LB RMSE 0.657** (Solafune).
+
+`PyTorch` · `U-Net` · `Remote Sensing`
+
+</td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
